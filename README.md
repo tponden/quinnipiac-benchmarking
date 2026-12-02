@@ -2,7 +2,7 @@
 
 An institutional-effectiveness style analysis comparing Quinnipiac University with the 29 institutions in its IPEDS custom comparison group, built entirely from public federal data.
 
-**[View the interactive dashboard →](https://YOUR-GITHUB-USERNAME.github.io/quinnipiac-benchmarking/)**
+**[View the interactive dashboard →](https://tponden.github.io/quinnipiac-benchmarking/)**
 
 The dashboard covers retention, completion, affordability, post-graduation outcomes and equity in completion. It includes:
 
