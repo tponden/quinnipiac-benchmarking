@@ -1,0 +1,16 @@
+PASS all 30 institutions present
+PASS one row per institution
+PASS ADM_RATE within 0-1
+PASS RET_FT4 within 0-1
+PASS C150_4 within 0-1
+PASS C100_4 within 0-1
+PASS C150_4_PELL within 0-1
+PASS C150_4_BLACK within 0-1
+PASS C150_4_HISP within 0-1
+PASS C150_4_WHITE within 0-1
+PASS PCTPELL within 0-1
+FLAG Northeastern University: four-year graduation reported as 0%; set to missing
+FLAG no average SAT reported (excluded from model only): Sacred Heart University, Southern Connecticut State University
+MODEL C150_4: n=28, R^2=0.77, coefficients=[0.23926, 0.00053, -0.62256, -0.02068]
+MODEL RET_FT4: n=28, R^2=0.76, coefficients=[0.52942, 0.00033, -0.27989, -0.02638]
+PASS trend years 2009-2025, 508 rows
